@@ -245,3 +245,19 @@
 #footer strong { color: #fff; }
 .card p, .card .meta, .card h3, .prose p, .prose li, .timeline p { text-align: left; }
 .cards.people .card p, .cards.people .card .meta, .cards.people .card h3 { text-align: center; }
+
+/* Banner photo: darken slightly so white text reads over light water,
+   and keep the egret (left of center) in frame on narrow screens */
+#header {
+	background-image: linear-gradient(rgba(10, 25, 15, 0.45), rgba(10, 25, 15, 0.35)), url("../../images/header.jpg");
+	background-position: 27% 35%;
+}
+#header .inner header h1 a,
+#header .inner header p {
+	text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+/* Inner pages have a short banner: show the band of the photo with the egret */
+body.no-sidebar #header {
+	background-attachment: scroll;
+	background-position: 27% 25%;
+}
