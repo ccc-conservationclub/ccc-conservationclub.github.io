@@ -261,3 +261,25 @@ body.no-sidebar #header {
 	background-attachment: scroll;
 	background-position: 27% 25%;
 }
+
+/* Club logo */
+.club-logo {
+	width: 150px;
+	height: 150px;
+	display: block;
+	margin: 0 auto 1.5em auto;
+	filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.35));
+}
+.club-logo-small {
+	width: 1.3em;
+	height: 1.3em;
+	vertical-align: middle;
+	margin: -0.15em 0.4em 0 0;
+}
+body.homepage #header h1 { font-size: 3.25em; }
+@media screen and (max-width: 736px) {
+	.club-logo { width: 110px; height: 110px; margin-bottom: 1em; }
+	body.homepage #header h1 { font-size: 2em; }
+	#header h1 { font-size: 1.4em; }
+}
+.cards.people .card img[src$="logo.png"] { object-fit: contain; background: #fff; }

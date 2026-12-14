@@ -1,4 +1,4 @@
-# CCC Conservation Club website
+# Central California Conservation Club (CCCC) website
 
 Live at https://ccc-conservationclub.github.io
 
