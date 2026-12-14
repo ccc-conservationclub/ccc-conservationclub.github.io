@@ -1,0 +1,247 @@
+/* Conservation Club additions to Helios.
+   Edit colors here rather than in main.css. */
+
+/* Banner title on the home page */
+#header .inner header h1 a { color: #fff; }
+.homepage #header .inner header p { font-size: 1.1em; }
+
+/* Small subtitle under the logo on inner pages */
+#header .inner header .page-sub {
+	color: #fff;
+	margin: 0.5em 0 0 0;
+	font-size: 1em;
+	letter-spacing: 0.05em;
+}
+
+/* Card grid used on Opportunities, Where We've Gone and What We've Done */
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 1.75em;
+	margin: 2em 0;
+	text-align: left;
+}
+
+.card {
+	background: #fff;
+	border: solid 1px #e5e5e5;
+	border-radius: 6px;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card img {
+	width: 100%;
+	height: 190px;
+	object-fit: cover;
+	display: block;
+}
+
+.card .card-body {
+	padding: 1.25em 1.4em 1.4em 1.4em;
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+}
+
+.card h3 {
+	font-size: 1.15em;
+	margin: 0 0 0.3em 0;
+}
+
+.card .meta {
+	font-size: 0.85em;
+	color: #5fa86e;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	margin: 0 0 0.75em 0;
+}
+
+.card p {
+	margin: 0 0 1em 0;
+	font-size: 0.95em;
+}
+
+.card .button {
+	margin-top: auto;
+	align-self: flex-start;
+	font-size: 0.8em;
+}
+
+.card blockquote {
+	border-left: solid 3px #5fa86e;
+	margin: 0 0 1em 0;
+	padding: 0 0 0 1em;
+	font-style: italic;
+	font-size: 0.95em;
+}
+
+/* Alumni cards: round photo */
+.cards.people .card img {
+	width: 130px;
+	height: 130px;
+	border-radius: 100%;
+	margin: 1.5em auto 0 auto;
+}
+.cards.people .card .card-body { text-align: center; }
+.cards.people .card .button { align-self: center; }
+
+/* Tags on opportunity cards */
+.tag {
+	display: inline-block;
+	font-size: 0.75em;
+	background: #eef6f0;
+	color: #3f7d4e;
+	border-radius: 3px;
+	padding: 0.1em 0.6em;
+	margin: 0 0.3em 0.4em 0;
+}
+
+/* Filter buttons on Opportunities and Gallery */
+.filters { margin: 1em 0 0 0; text-align: center; }
+.filters button {
+	background: #fff;
+	color: #1f2d24;
+	border: solid 1px #ccc;
+	font-size: 0.8em;
+	padding: 0.4em 1.2em;
+	margin: 0.25em;
+	cursor: pointer;
+}
+.filters button.active,
+.filters button:hover {
+	background: #5fa86e;
+	border-color: #5fa86e;
+	color: #fff;
+}
+
+/* Photo gallery */
+.album { margin: 0 0 3em 0; text-align: left; }
+.album h3 { margin: 0 0 0.25em 0; }
+.album .meta { color: #888; font-size: 0.9em; margin: 0 0 1em 0; }
+
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 0.6em;
+}
+.gallery a {
+	border: 0;
+	display: block;
+	overflow: hidden;
+	border-radius: 4px;
+	aspect-ratio: 4 / 3;
+}
+.gallery img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	transition: transform 0.3s ease;
+}
+.gallery a:hover img { transform: scale(1.05); }
+
+/* Lightbox */
+#lightbox {
+	position: fixed;
+	inset: 0;
+	background: rgba(10, 18, 12, 0.92);
+	display: none;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	z-index: 20000;
+	padding: 2em;
+}
+#lightbox.open { display: flex; }
+#lightbox img {
+	max-width: 92vw;
+	max-height: 80vh;
+	border-radius: 4px;
+	box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+}
+#lightbox .caption {
+	color: #eee;
+	margin-top: 1em;
+	text-align: center;
+	max-width: 50em;
+}
+#lightbox .lb-btn {
+	position: absolute;
+	background: none;
+	border: 0;
+	color: #fff;
+	font-size: 2.5em;
+	cursor: pointer;
+	padding: 0.25em 0.5em;
+	line-height: 1;
+	opacity: 0.75;
+	box-shadow: none;
+}
+#lightbox .lb-btn:hover { opacity: 1; background: none; }
+#lightbox .lb-close { top: 0.25em; right: 0.25em; }
+#lightbox .lb-prev { left: 0.25em; top: 50%; transform: translateY(-50%); }
+#lightbox .lb-next { right: 0.25em; top: 50%; transform: translateY(-50%); }
+
+/* Timeline on What We've Done */
+.timeline { text-align: left; margin: 2em 0; }
+.timeline .entry {
+	display: grid;
+	grid-template-columns: 9em 1fr;
+	gap: 1.5em;
+	padding: 1.5em 0;
+	border-top: solid 1px #e5e5e5;
+}
+.timeline .entry:first-child { border-top: 0; }
+.timeline .date {
+	font-weight: 600;
+	color: #5fa86e;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	font-size: 0.9em;
+}
+.timeline h3 { margin: 0 0 0.3em 0; }
+.timeline img {
+	max-width: 100%;
+	border-radius: 4px;
+	margin: 0.75em 0 0 0;
+}
+@media screen and (max-width: 736px) {
+	.timeline .entry { grid-template-columns: 1fr; gap: 0.5em; }
+}
+
+/* Stats strip on the home page */
+.stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 1em;
+	margin: 2em 0 0 0;
+}
+.stats div strong {
+	display: block;
+	font-size: 2.5em;
+	color: #5fa86e;
+	line-height: 1.1;
+}
+
+/* Footer tweaks */
+#footer .quick-links li { padding: 0.4em 0; }
+#footer .meeting p { margin: 0 0 0.75em 0; }
+#footer .disclaimer {
+	font-size: 0.85em;
+	color: #888;
+	margin-top: 1em;
+}
+
+/* Text left-aligned inside long pages */
+.prose { text-align: left; }
+.prose ul { margin-left: 1.5em; list-style: disc; }
+.prose ul li { padding-left: 0.25em; }
+
+/* Fixes */
+#footer strong { color: #fff; }
+.card p, .card .meta, .card h3, .prose p, .prose li, .timeline p { text-align: left; }
+.cards.people .card p, .cards.people .card .meta, .cards.people .card h3 { text-align: center; }
