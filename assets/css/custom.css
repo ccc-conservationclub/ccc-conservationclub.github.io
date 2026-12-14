@@ -282,4 +282,4 @@ body.homepage #header h1 { font-size: 3.25em; }
 	body.homepage #header h1 { font-size: 2em; }
 	#header h1 { font-size: 1.4em; }
 }
-.cards.people .card img[src$="logo.png"] { object-fit: contain; background: #fff; }
+.cards.people .card img[src$="club-logo.png"] { object-fit: contain; background: #fff; }
